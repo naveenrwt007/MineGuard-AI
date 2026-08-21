@@ -788,10 +788,12 @@ Dataset source / download:
 
 Recommended local structure:
 
+```text
 data/
 └── crack_dataset/
     ├── crack/
     └── no_crack/
+```
 
 Add the exact public dataset page above so another user can download the same source data without searching for it manually.
 
@@ -830,6 +832,7 @@ Rocktopo UAV Dataset
 
 Expected local structure:
 
+```text
 data/
 └── normal_rock/
     ├── UAV_240924/
@@ -838,6 +841,7 @@ data/
     └── UAV_250924/
         ├── DJI_....JPG
         └── ...
+```
 
 For the prototype surface-change example, images from the two acquisition sets are treated as before/after observations and processed using:
 
