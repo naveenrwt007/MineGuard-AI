@@ -1,0 +1,33 @@
+{
+  "model_name": "MineGuard Risk Model V1",
+  "model_type": "RandomForestClassifier",
+  "features": [
+    "slope_deg",
+    "elevation_m",
+    "aspect_deg",
+    "rainfall_mm_h",
+    "rainfall_6h_mm",
+    "rainfall_24h_mm",
+    "temperature_c",
+    "vibration_g",
+    "displacement_mm",
+    "displacement_rate_mm_h",
+    "strain_microstrain",
+    "pore_pressure_kpa",
+    "crack_score",
+    "surface_change_score",
+    "loose_rock_score",
+    "sensor_quality"
+  ],
+  "target": "instability_event",
+  "decision_threshold": 0.18506828735123415,
+  "split_strategy": "chronological_70_15_15",
+  "test_metrics": {
+    "ROC-AUC": 0.9928944618599791,
+    "PR-AUC": 0.6591006423095975,
+    "Precision": 0.631578947368421,
+    "Recall": 0.8,
+    "F1": 0.7058823529411765
+  },
+  "note": "Synthetic SIH proof-of-concept model; not field-calibrated."
+}

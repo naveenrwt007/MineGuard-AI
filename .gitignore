@@ -1,0 +1,24 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+dist/
+build/
+
+# ML / dataset files
+dataset/
+datasets/
+data/
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
