@@ -482,6 +482,63 @@ MineGuard-AI/
 │
 └── README.md
 ```
+# 📦 Datasets
+
+MineGuard AI uses multiple datasets for crack detection, UAV surface-change analysis, and rockfall risk prediction.
+
+## 🪨 Rock Crack / Non-Crack Dataset
+
+**Purpose:** Training and validating the ResNet18 rock crack classification model.
+
+- Crack images: **510**
+- Classes: **Crack / No-Crack**
+- Used to generate the `crack_score` for multimodal risk prediction.
+
+**Dataset Source:** `[Add original dataset link here]`
+
+---
+
+## 🛰️ Rocktopo UAV Dataset
+
+**Purpose:** Normal-rock imagery and temporal surface-change detection.
+
+| Dataset | Images |
+|---|---:|
+| `UAV_240924` | 548 |
+| `UAV_250924` | 568 |
+| **Total** | **1,116** |
+
+The two UAV image sets are used for before/after surface comparison using **SIFT, RANSAC, Homography, and Image Registration**.
+
+**Dataset Source:** `[Add Rocktopo dataset link here]`
+
+---
+
+## 📡 Sensor / Risk Prediction Data
+
+**Purpose:** Training and testing the rockfall risk prediction model.
+
+Important features include:
+
+- Slope angle
+- Elevation
+- Aspect
+- Hourly rainfall
+- 6-hour rainfall
+- 24-hour rainfall
+- Temperature
+- Vibration
+- Displacement
+- Displacement rate
+- Rock strain
+- Pore pressure
+- Sensor quality
+- Crack score
+- Surface-change score
+
+**Data Source / Generation Method:** `[Add source or generation method here]`
+
+> **Note:** Large datasets are not included in this repository. Download them separately from the sources above before reproducing the experiments.
 
 ---
 
