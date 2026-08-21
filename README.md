@@ -512,6 +512,49 @@ http://127.0.0.1:8000/docs
 git clone <YOUR-GITHUB-REPOSITORY-URL>
 cd MineGuard-AI
 ```
+## 📦 Datasets
+
+MineGuard AI uses multiple datasets for its computer-vision and
+surface-change modules.
+
+### 1. Rock Crack / Non-Crack Dataset
+Purpose: Training the rock crack classification model.
+
+Source: [Exact dataset name]
+Download: [DIRECT DATASET URL]
+
+After downloading, organize it as:
+dataset/
+├── crack/
+└── no_crack/
+
+### 2. Rocktopo UAV Dataset
+Purpose: Normal rock imagery and temporal surface-change detection.
+
+Source: Rocktopo [exact dataset/repository]
+Download: [DIRECT DATASET URL]
+
+Required UAV sets:
+normal_rock/
+├── UAV_240924/
+└── UAV_250924/
+
+UAV_240924: 548 images
+UAV_250924: 568 images
+Total: 1,116 images
+
+### 3. Sensor / Risk Prediction Data
+Purpose: Training/testing the rockfall risk prediction model.
+
+Source: [Exact source or generation method]
+Download: [URL, if publicly available]
+
+Important features include:
+- Rainfall
+- Pore pressure
+- Rock strain
+- Displacement rate
+- Crack severity
 
 ---
 
