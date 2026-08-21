@@ -708,19 +708,6 @@ MineGuard AI aims to help mining operations:
 
 ---
 
-# 👥 Team MineGuard AI
-
-| Name | Role |
-|---|---|
-| **Naveen Singh Rawat** | Team Member / AI & Full Stack |
-| **Devansh Verma** | Team Member |
-| **Krishna Dhiman** | Team Member |
-| **Pratham Singh** | Team Member |
-| **Anamika Chauhan** | Team Member |
-| **Palak** | Team Member |
-
----
-
 # 📜 Disclaimer
 
 MineGuard AI is an educational and research prototype developed for hackathon purposes.
